@@ -39,3 +39,19 @@
 1. 서로 준비하는 부분이 겹치지 않도록 하기 위함.
 2. 해당 이슈는 반드시 NewFeature 라벨을 붙여야함.
 3. 현재 28기를 대상으로 진행함으로 SOPT 28기 Android Part 이외 이슈는 처리하지 않습니다.
+
+### 3. 예제  작성 및 PR
+
+- 예제 작성 규칙
+  1. 반드시 해당 예제 사용법 혹은 설명 README를 첨부해주시기 바랍니다.       
+
+[예제 작성후 PR 보내는 방법 · jinsu4755/SOPT28_AdditionalExample Wiki (github.com)](https://github.com/jinsu4755/SOPT28_AdditionalExample/wiki/예제-작성후-PR-보내는-방법)
+
+오픈소스 혹은 fork를 사용한 Pr을 보내는 방법을 모른다면 위 링크를 꼭 참고해주시기 바립니다.
+
+- PR 제목 권장 사항
+  어떤 예제 프로젝트인지 제목으로 표시.
+
+- PR 내용 권장 사항
+
+  PR  탬플릿을 따라 내용을 작성해주시기 바랍니다.
